@@ -1,0 +1,8 @@
+[drover]
+; socks5 or http, with optional user:pass@
+proxy = socks5://127.0.0.1:1080
+; proxy = http://user:pass@127.0.0.1:8080
+
+; optional: path to a raw packet to replay before Discord's voice IP
+; discovery packet, same purpose as drover-packet.bin on Windows
+;packet = /home/you/.config/drover/drover-packet.bin
