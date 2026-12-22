@@ -11,7 +11,7 @@ It replicates the two things the Windows version actually does to Discord's own
 ## Build
 
 ```
-git clone [https://github.com/ExpirealBurner/UAE-Phoenix-bypass-Linux](https://github.com/ExpirealBurner/UAE-Phoenix-bypass-Linux)
+git clone https://github.com/ExpirealBurner/UAE-Phoenix-bypass-Linux
 
 cd UAE-Phoenix-bypass-Linux
 
