@@ -51,9 +51,7 @@ LD_PRELOAD=/path/to/drover.so /path/to/phoenix-*/discord
 
 ## Although
 
-\*\*If Discord Phoenix doesn’t connect to the internet, you may need to make your drover.ini look like the following
-
-\*\*
+\*\*If Discord Phoenix doesn’t connect to the internet, you may need to make your drover.ini look slightly different. refer to fixdrover.ini inside the "config" folder within "UAE-Phoenix-bypass-Linux"
 
 \*\*(THIS PROJECT WAS FULLY VIBECODED WITH CLAUDE AND IT’S LIKELY GOING TO HAVE ISSUES. PLEASE KEEP NOTE OF THAT WHEN DEBUGGING.)
 
